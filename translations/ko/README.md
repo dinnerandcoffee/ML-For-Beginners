@@ -1,3 +1,35 @@
+```markdown
+# 초보자를 위한 머신러닝 - 교육과정 (Korean)
+
+이 저장소는 Scikit-learn 중심의 12주(26개 레슨) 분량 '고전적인 머신러닝' 커리큘럼입니다. 각 레슨은
+- 읽을 거리(교안)
+- 실습 코드(주로 Python, 일부 R)
+- 사전/사후 퀴즈
+- 과제 및 도전 과제
+를 포함하며 프로젝트 기반 학습으로 구성되어 있습니다.
+
+이 문서는 원본 영어 README의 핵심을 한국어로 요약한 최초 초안입니다. 전체 내용과 세부 과제, 해답은 원본 레포의 각 레슨 폴더를 참고하세요.
+
+## 시작하기
+
+1. 이 저장소를 포크(Fork)하세요.
+2. 로컬로 클론하세요:
+
+```bash
+git clone https://github.com/your-username/ML-For-Beginners.git
+```
+
+3. 레슨을 따라가며 코드를 실행하려면 Python 환경(권장: venv 또는 conda)을 준비하세요. 각 레슨의 `README.md`에 필요한 패키지와 실행 방법이 적혀 있습니다.
+
+## 번역 참여
+
+번역/현지화에 기여하고 싶다면 `TRANSLATIONS.md`를 읽고 안내에 따라 PR을 보내주세요. 이 저장소는 자동화된 번역 워크플로우를 사용하므로 `translations/ko/README.md` 같은 파일을 추가하면 자동 빌드에 포함됩니다.
+
+---
+
+원본 레포의 전체 구조와 레슨 목록은 루트 README(영어)를 참고하세요: https://github.com/dinnerandcoffee/ML-For-Beginners
+
+```
 <!--
 CO_OP_TRANSLATOR_METADATA:
 {
